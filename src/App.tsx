@@ -55,7 +55,7 @@ function App() {
         </p>
       </header>
 
-      <div className="container">
+      <main className="container">
         <svg
           ref={svgRef}
           role="graphics-document"
@@ -70,7 +70,7 @@ function App() {
             ? formatShotSummary(inspectedHex)
             : "Focus or point at a shot hex to inspect its makes, attempts, and percentage."}
         </p>
-      </div>
+      </main>
     </>
   );
 }
