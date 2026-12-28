@@ -12,9 +12,12 @@ describe("App", () => {
     expect(screen.getByText("Ja Morant")).toBeVisible();
     expect(screen.getByText("2019-20")).toBeVisible();
     expect(screen.getByText(/937 attempts, 447 makes, and 293/)).toBeVisible();
+    const main = screen.getByRole("main");
+    expect(main).toBeVisible();
     const chart = screen.getByRole("graphics-document", {
       name: "Ja Morant 2019-20 Regular Season shot chart",
     });
+    expect(main).toContainElement(chart);
     expect(chart).toBeVisible();
     expect(chart).toHaveAttribute("viewBox", expect.stringMatching(/^0 0 954 /));
     expect(screen.getAllByRole("graphics-symbol")).toHaveLength(284);
